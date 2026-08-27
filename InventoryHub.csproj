@@ -6,4 +6,14 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <!-- By default the SDK only copies wwwroot on `dotnet publish`. Copying it
+         on build too means the app also works if launched directly from
+         bin/Debug/net8.0 (e.g. by double-clicking the exe) instead of via
+         `dotnet run` from the project root. -->
+    <Content Update="wwwroot/**/*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
 </Project>
