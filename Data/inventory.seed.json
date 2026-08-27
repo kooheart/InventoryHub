@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Mouse",
+    "sku": "WM-1001",
+    "category": "Electronics",
+    "quantity": 42,
+    "price": 19.99,
+    "updatedAt": "2026-08-01T10:00:00Z"
+  },
+  {
+    "id": "2",
+    "name": "Mechanical Keyboard",
+    "sku": "MK-2002",
+    "category": "Electronics",
+    "quantity": 15,
+    "price": 59.99,
+    "updatedAt": "2026-08-02T10:00:00Z"
+  },
+  {
+    "id": "3",
+    "name": "Standing Desk",
+    "sku": "SD-3003",
+    "category": "Furniture",
+    "quantity": 8,
+    "price": 249.00,
+    "updatedAt": "2026-08-03T10:00:00Z"
+  },
+  {
+    "id": "4",
+    "name": "Desk Lamp",
+    "sku": "DL-4004",
+    "category": "Furniture",
+    "quantity": 30,
+    "price": 24.50,
+    "updatedAt": "2026-08-04T10:00:00Z"
+  },
+  {
+    "id": "5",
+    "name": "Notebook (Pack of 3)",
+    "sku": "NB-5005",
+    "category": "Office Supplies",
+    "quantity": 120,
+    "price": 6.75,
+    "updatedAt": "2026-08-05T10:00:00Z"
+  },
+  {
+    "id": "6",
+    "name": "27-inch Monitor",
+    "sku": "MN-6006",
+    "category": "Electronics",
+    "quantity": 5,
+    "price": 189.99,
+    "updatedAt": "2026-08-06T10:00:00Z"
+  }
+]
